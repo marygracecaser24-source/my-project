@@ -1,7 +1,7 @@
 <script setup>
-import HelloWorld from './components/HelloWorld.vue'
+import MyITECC6Project from './components/My ITECC6 Project.vue'
 </script>
 
 <template>
-  <HelloWorld />
+  <My ITECC6 Project />
 </template>
